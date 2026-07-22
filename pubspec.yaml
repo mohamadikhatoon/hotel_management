@@ -1,0 +1,31 @@
+name:  hotel_management
+description: "A Flutter Hotel Management Mini Application using MVC and Provider State Management."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management packages
+  provider: ^6.1.2
+
+  # Icons aur utility packages (Optional, utility ke liye achha hai)
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Agar aap Splash Screen ya Profile me custom local images use karna chahte hain,
+  # toh niche diye gaye assets section ko uncomment (lines ke starting se # hata kar) kar sakte hain:
+  # assets:
+  #   - assets/images/
